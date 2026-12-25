@@ -13,15 +13,34 @@ class MainApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
      return MaterialApp(
-      home: Scaffold(
-        appBar: AppBar(title: const Text('My lesssons'),),
+      home: MainScreen()
+    );
+  }
+}
+class MainScreen extends StatelessWidget{
+  const new({super.key});
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+        appBar: AppBar(title: const Text('My lessons'),),
         body: Column(
           children: [
             Center(
-              child: ElevatedButton(
-                onPressed:()=> Navigator.push(context, MaterialPageRoute(builder: (_) => const Lesson1Screen())), 
-                child: Text('tap me')),)],),
-      )
-    );
+              child: NavButton(
+                onPressed:()=> Navigator.push(context, MaterialPageRoute(builder: (_) => Lesson1Screen())), 
+                text: 'tap me'
+                ),)],),
+      );
+  }
+}
+class NavButton extends StatelessWidget{
+   final VoidCallback onPressed;
+  final String text;
+  const new({super.key, required this.onPressed, this.text=''});
+
+  @override
+  Widget build(BuildContext context) {
+  return ElevatedButton(onPressed: onPressed, child: Text(text));
+    
   }
 }

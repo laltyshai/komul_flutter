@@ -16,7 +16,7 @@ Teacher's plan: [week-01](../from%20teacher/weeks/week-01.md)
 **Use:** `MaterialApp`, `Scaffold`, `AppBar`, `body`, `Column`, `ElevatedButton`, `Navigator.push`
 **Task:** make a home screen with the title "My lessons" and one button. The button opens an empty screen "Lesson 1.3".
 **Extra:** 1) put the lesson screen in its own file 2) from now on, add a button here for every finished lesson
-- [ ] Done
+- [ + ] Done
 
 > 📚 Your own library is open. Now fill it, one lesson at a time!
 
