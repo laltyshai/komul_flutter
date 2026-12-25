@@ -24,7 +24,7 @@ Teacher's plan: [week-01](../from%20teacher/weeks/week-01.md)
 **Use:** `print`, `'$name ${a + b}'`, `var`, `final`, `const`, type inference
 **Task:** store your name, birth year and city in variables. Show one sentence that also calculates your age.
 **Extra:** 1) print it to the console too 2) try to change a `final` and a `const`, and read the errors
-- [ ] Done
+- [ +] Done
 
 > 👋 Nice to meet you, developer! Your first variables are working.
 
