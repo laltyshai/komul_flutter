@@ -38,7 +38,8 @@ Teacher's plan: [week-01](../from%20teacher/weeks/week-01.md)
 
 ## 1.5 Day planner
 **Use:** `enum`, `switch` expression
-**Task:** create an enum with the days of the week. A `switch` expression returns a plan for each day. Show the plan for one day.
+**Task:** create an enum with the days of the week.
+A `switch` expression returns a plan for each day. Show the plan for one day.
 **Extra:** 1) group Saturday and Sunday in one case 2) show the plan for the real current day
 - [ ] Done
 
