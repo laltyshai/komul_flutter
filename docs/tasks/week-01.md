@@ -32,7 +32,7 @@ Teacher's plan: [week-01](../from%20teacher/weeks/week-01.md)
 **Use:** `if` / `else if` / `else`
 **Task:** write a function that takes a score (0-100) and returns A, B, C or F. Show one result.
 **Extra:** 1) create a list of student objects 2) show each student's grade as text 3) show them in a `ListView` with their names
-- [ ] Done
+- [ +] Done
 
 > 🅰️ You get an A for this one! Your code can make decisions now.
 

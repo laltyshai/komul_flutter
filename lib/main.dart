@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
-import './screens/lesson1.dart';
+import './widgets/buttons/nav_button.dart';
+import 'screens/week1/week1_screen.dart';
 // import riverpod
 void main() {
   // runApp(const MainApp(ProviderScope()));
@@ -27,20 +28,10 @@ class MainScreen extends StatelessWidget{
           children: [
             Center(
               child: NavButton(
-                onPressed:()=> Navigator.push(context, MaterialPageRoute(builder: (_) => Lesson1Screen())), 
+                onPressed:()=> Navigator.push(context, MaterialPageRoute(builder: (_) => Week1Screen())), 
                 text: 'tap me'
                 ),)],),
       );
   }
 }
-class NavButton extends StatelessWidget{
-   final VoidCallback onPressed;
-  final String text;
-  const new({super.key, required this.onPressed, this.text=''});
 
-  @override
-  Widget build(BuildContext context) {
-  return ElevatedButton(onPressed: onPressed, child: Text(text));
-    
-  }
-}

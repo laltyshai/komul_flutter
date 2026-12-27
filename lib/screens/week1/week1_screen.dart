@@ -1,0 +1,33 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:flutter_practice/widgets/buttons/nav_button.dart';
+import 'package:flutter_practice/screens/week1/lesson1_3.dart';
+import 'package:flutter_practice/screens/week1/lesson1_4.dart';
+
+class Week1Screen extends StatelessWidget {
+  const new({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+
+    return Scaffold(
+      appBar: AppBar(title: const Text('Week1')),
+      body: Column(
+        children: [
+          Center(
+            child: NavButton(
+              onPressed: ()=> Navigator.push(context, MaterialPageRoute(builder: (_) => Lesson1Screen())), 
+              text: 'lesson 1.3',
+            ),
+          ),  
+          Center(
+            child: NavButton(
+              onPressed: ()=> Navigator.push(context, MaterialPageRoute(builder: (_) => Lesson1_4Screen())), 
+              text: 'lesson 1.4',
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+}

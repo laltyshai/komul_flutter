@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter_practice/widgets/buttons/nav_button.dart';
 
 class Lesson1Screen extends StatelessWidget {
   new({super.key});
@@ -19,9 +20,9 @@ class Lesson1Screen extends StatelessWidget {
       body: Column(
         children: [
           Center(
-            child: ElevatedButton(
+            child: NavButton(
               onPressed: () => {},
-              child: Text('I finished lesson 1.2!'),
+              text: 'lesson 1.2',
             ),
           ),
           Text(textMessage
@@ -30,6 +31,5 @@ class Lesson1Screen extends StatelessWidget {
       ),
     );
   }
+ 
 }
-// **Task:** store your name, birth year and city in variables. Show one sentence that also calculates your age.
-// **Extra:** 1) print it to the console too 2) try to change a `final` and a `const`, and read the errors
