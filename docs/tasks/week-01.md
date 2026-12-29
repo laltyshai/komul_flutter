@@ -49,7 +49,7 @@ A `switch` expression returns a plan for each day. Show the plan for one day.
 **Use:** `for`, `for-in`, `while`
 **Task:** go from 1 to 30. Show Fizz for multiples of 3, Buzz for 5, FizzBuzz for both.
 **Extra:** 1) write it again with `while` 2) use `for-in` to count how many times each word appears
-- [ ] Done
+- [+] Done
 
 > 🐝 Fizz, Buzz, done! This is a real interview question, and you solved it.
 
@@ -57,7 +57,7 @@ A `switch` expression returns a plan for each day. Show the plan for one day.
 **Use:** `String?`, `?.`, `??`, `!`, `late`
 **Task:** write a function that takes a `String?` and returns its length, or 0 if it is null. Show the result for a word and for null.
 **Extra:** 1) show "No nickname" when a nickname is null 2) use `!` on a null value and read the crash 3) use a `late` variable before you set it and read the error
-- [ ] Done
+- [+] Done
 
 > 🛡️ Null is not scary anymore. You know how to handle it!
 

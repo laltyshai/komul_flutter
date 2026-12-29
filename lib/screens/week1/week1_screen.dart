@@ -4,6 +4,7 @@ import 'package:flutter_practice/screens/week1/lesson1_3.dart';
 import 'package:flutter_practice/screens/week1/lesson1_4.dart';
 import 'package:flutter_practice/screens/week1/lesson1_5.dart';
 import 'package:flutter_practice/screens/week1/lesson1_6.dart';
+import 'package:flutter_practice/screens/week1/lesson1_7.dart';
 
 class Week1Screen extends StatelessWidget {
   const new({super.key});
@@ -37,6 +38,12 @@ class Week1Screen extends StatelessWidget {
             child: NavButton(
               onPressed: ()=> Navigator.push(context, MaterialPageRoute(builder: (_) => Lesson1_6Screen())), 
               text: 'lesson 1.6',
+            ),
+          ),
+           Center(
+            child: NavButton(
+              onPressed: ()=> Navigator.push(context, MaterialPageRoute(builder: (_) => Lesson1_7Screen())), 
+              text: 'lesson 1.7',
             ),
           ),
         ],
