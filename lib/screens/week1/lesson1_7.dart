@@ -10,24 +10,29 @@ class Lesson1_7Screen extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(title: Text("Lesson 1.7")),
-      body: Center(
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.center,
-          // mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Container(
-              height: 80,
-              width: 80,
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                color: blueAccent,
+      body: SingleChildScrollView(
+        scrollDirection: Axis.vertical,
+        child: Center(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.center,
+            // mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Image.asset("images/img1.png"),
+              Container(
+                height: 80,
+                width: 80,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: blueAccent,
+                ),
               ),
-            ),
-            SizedBox(height: 20),
+              SizedBox(height: 20),
 
-            displayProfile(nick),
-            displayProfile(nullNick),
-          ],
+              displayProfile(nick),
+              displayProfile(nullNick),
+              Image.asset("images/img2.png"),
+            ],
+          ),
         ),
       ),
     );
