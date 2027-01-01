@@ -65,7 +65,7 @@ A `switch` expression returns a plan for each day. Show the plan for one day.
 **Use:** positional, optional `[]` and named `{required}` parameters, arrow `=>`
 **Task:** write a function that returns an order text. The drink is positional, the size is named and required. Show 2 orders.
 **Extra:** 1) add an optional `[]` parameter for a note 2) write a price function with `=>`
-- [ ] Done
+- [+] Done
 
 > ☕ Order ready! You earned a real coffee too.
 
