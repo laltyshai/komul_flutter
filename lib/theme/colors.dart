@@ -19,7 +19,8 @@ const Color blue700 = Color.fromRGBO(29, 78, 216, 1);
 const Color blueFeed = Color.fromRGBO(37, 99, 235, 1);
 const Color blueWash = Color.fromRGBO(239, 244, 254, 1);
 
-const Color pastelPurple =Color.fromRGBO(198, 173, 243, 1);
+const Color pastelPurple = Color.fromRGBO(198, 173, 243, 1);
+const Color pastelBlue = Color.fromARGB(255, 173, 212, 243);
 const Color purple600 = Color.fromRGBO(124, 58, 237, 1);
 const Color purpleWash = Color.fromRGBO(245, 240, 254, 1);
 const Color blueAccent = Colors.blueAccent;
