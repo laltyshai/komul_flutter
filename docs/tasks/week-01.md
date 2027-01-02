@@ -73,7 +73,7 @@ A `switch` expression returns a plan for each day. Show the plan for one day.
 **Use:** class, constructor with `this.`, named constructor, getter
 **Task:** create a `BankAccount` with deposit and withdraw. Refuse a withdrawal that makes the balance negative. Show the balance after 3 operations.
 **Extra:** 1) add a named constructor for an empty account 2) add a getter that returns the balance as text with a currency 3) read about the newer `const new(...)` constructor style in the teacher's plan and try it
-- [ ] Done
+- [+] Done
 
 > 💰 Your first real class! Your skills are growing like a bank account.
 
@@ -81,7 +81,7 @@ A `switch` expression returns a plan for each day. Show the plan for one day.
 **Use:** records, patterns (destructuring)
 **Task:** write a function that returns the smallest and largest number of a list as one record. Unpack it into two variables and show them.
 **Extra:** 1) make a list of `(label, count)` records and show each one
-- [ ] Done
+- [+] Done
 
 > 📦 Two values in one go. Clean and smart!
 

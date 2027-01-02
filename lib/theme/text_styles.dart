@@ -15,19 +15,6 @@ class Tstyle {
     fontFeatures: [FontFeature.tabularFigures()],
   );
 
-  /// The card price. Same 28/34 metrics as [bighead] but Medium weight and a
-  /// tighter -4% track — the listing card's price is a quiet big number, not a
-  /// screen heading, so it deliberately does NOT reuse [bighead]'s Bold/-2%.
-  static const TextStyle bigPrice = TextStyle(
-    fontFamily: kFontFamily,
-    fontSize: 28,
-    height: 34 / 28,
-    leadingDistribution: TextLeadingDistribution.even,
-    letterSpacing: -0.04 * 28,
-    fontWeight: FontWeight.w500,
-    color: black0,
-    fontFeatures: [FontFeature.tabularFigures()],
-  );
 
   static const TextStyle head = TextStyle(
     fontFamily: kFontFamily,
